@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расчёт БЖУ — Фитнес & ЗОЖ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О тренере</a>
+        <a href="programs.html">Программы</a>
+        <a href="nutrition.html">Питание</a>
+        <a href="metrics.html">Биометрика</a>
+        <a href="progress.html">Прогресс</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Контакты</a>
+    </nav>
+
+    <main class="container">
+        <div class="breadcrumbs">
+            <a href="index.html">Главная</a> →
+            <a href="nutrition.html">Питание</a> →
+            Расчёт БЖУ
+        </div>
+
+        <h1>📊 Расчёт БЖУ под цель</h1>
+        <p>Индивидуальные нормы — основа результата.</p>
+
+        <h2>Шаг 1: Рассчитайте TDEE</h2>
+        <p>Используйте <a href="tdee-calculator.html">калькулятор TDEE</a>.</p>
+
+        <h2>Шаг 2: Примените корректировку</h2>
+        <table>
+            <tr><th>Цель</th><th>Калории</th><th>Белок (г/кг)</th><th>Жиры (%)</th><th>Углеводы</th></tr>
+            <tr><td>Похудение</td><td>TDEE − 200…300</td><td>1.8–2.2</td><td>20–25</td><td>остаток</td></tr>
+            <tr><td>Набор</td><td>TDEE + 200…300</td><td>2.0–2.4</td><td>25–30</td><td>остаток</td></tr>
+            <tr><td>Поддержка</td><td>TDEE</td><td>1.6–2.0</td><td>25–30</td><td>остаток</td></tr>
+        </table>
+
+        <h2>Пример</h2>
+        <p>
+            Мужчина, TDEE = 2500 ккал, цель — похудение:<br>
+            Калории: 2200<br>
+            Белок: 75 кг × 2.0 = 150 г (600 ккал)<br>
+            Жиры: 2200 × 0.25 = 550 ккал → 61 г<br>
+            Углеводы: (2200 − 600 − 550) / 4 = 262 г
+        </p>
+
+        <a href="nutrition.html" class="btn back-btn">← Назад к Питанию</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Фитнес & ЗОЖ. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

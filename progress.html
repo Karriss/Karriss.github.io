@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прогресс — Фитнес & ЗОЖ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О тренере</a>
+        <a href="programs.html">Программы</a>
+        <a href="nutrition.html">Питание</a>
+        <a href="metrics.html">Биометрика</a>
+        <a href="progress.html" class="active">Прогресс</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Контакты</a>
+    </nav>
+
+    <main class="container">
+        <h1>Твой прогресс — в цифрах и графиках</h1>
+        <p>Данные из приложения автоматически строят графики и сравнивают с целями.</p>
+
+        <div class="charts">
+            <div class="chart-card">
+                <h3>Вес (последние 90 дней)</h3>
+                <div class="chart-placeholder">
+                    <pre>
+Вес (кг)
+82 |     ●
+80 |   ●   ●
+78 | ●       ●
+76 |           ●
+   +----------------
+     0   30   60   90 (дни)
+Цель: 75 кг → 🎯
+          </pre>
+                </div>
+                <p>Тренд: <span class="trend down">−0.3 кг/нед</span></p>
+            </div>
+
+            <div class="chart-card">
+                <h3>Среднее по калориям (неделя)</h3>
+                <div class="chart-placeholder">
+                    <pre>
+Ккал
+3000|       ▇▇
+2500| ▇▇▇ ▇▇▇▇▇ ▇▇▇  ← TDEE = 2500
+2000| ▇▇  ▇▇  ▇▇
+     +---------------
+      Пн Вт Ср Чт Пт Сб Вс
+          </pre>
+                </div>
+                <p>Дефицит: <span class="trend down">−200 ккал/день</span></p>
+            </div>
+
+            <div class="chart-card">
+                <h3>БЖУ (среднее за неделю)</h3>
+                <div class="chart-placeholder">
+                    <pre>
+Белки:  ██████████ 150 г (2.0 г/кг)
+Жиры:   ██████ 65 г (25%)
+Углеводы: ████████████ 220 г (55%)
+          </pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="note">
+            <p>📊 Все графики обновляются в реальном времени при синхронизации с приложением.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Фитнес & ЗОЖ. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

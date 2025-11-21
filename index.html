@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фитнес & ЗОЖ — Твой путь к здоровью</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="active">Главная</a>
+        <a href="about.html">О тренере</a>
+        <a href="programs.html">Программы</a>
+        <a href="nutrition.html">Питание</a>
+        <a href="metrics.html">Биометрика</a>
+        <a href="progress.html">Прогресс</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Контакты</a>
+    </nav>
+
+    <header>
+        <h1>Фитнес & ЗОЖ</h1>
+        <p>Твой путь к здоровью — с персональным подходом и данными</p>
+        <a href="contact.html" class="btn">Начать тренироваться</a>
+    </header>
+
+    <section class="app-promo">
+        <div class="app-content">
+            <h2>Трекер прогресса в твоём телефоне</h2>
+            <p>Отслеживай вес, калории, БЖУ, цели — в реальном времени. Данные синхронизируются с тренером через защищённое API.</p>
+            <div class="app-badges">
+                <svg class="badge" width="120" height="40" viewBox="0 0 120 40">
+                    <rect width="120" height="40" rx="8" fill="#000" />
+                    <text x="60" y="25" font-family="sans-serif" font-size="12" fill="#fff" text-anchor="middle">App Store</text>
+                </svg>
+                <svg class="badge" width="120" height="40" viewBox="0 0 120 40">
+                    <rect width="120" height="40" rx="8" fill="#0d3a6d" />
+                    <text x="60" y="25" font-family="sans-serif" font-size="12" fill="#fff" text-anchor="middle">Google Play</text>
+                </svg>
+            </div>
+        </div>
+        <div class="app-mockup">
+            <div class="phone">
+                <div class="screen">
+                    <div class="screen-header">Прогресс</div>
+                    <div class="metric">Вес: <strong>78.2 кг</strong> <span class="trend down">↓0.5</span></div>
+                    <div class="metric">Калории: <strong>2100/2500</strong></div>
+                    <div class="chart">📊 График веса (30 дн.)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="interactive">
+        <button id="revealBtn" class="btn">Как рассчитывается твоя норма калорий?</button>
+        <div id="hiddenText" class="hidden-text">
+            <p><strong>TDEE</strong> (общая энергозатрата) = <strong>BMR</strong> (базовый обмен) × <strong>Коэффициент активности</strong>.</p>
+            <p>
+                <strong>BMR</strong> (для мужчин по Миффлину-Сан Жеору):<br>
+                <code>10 × вес(кг) + 6.25 × рост(см) − 5 × возраст(г) + 5</code>
+            </p>
+            <p>
+                Пример: мужчина, 22 г, 180 см, 75 кг, умеренная активность (×1.55):<br>
+                BMR = 10×75 + 6.25×180 − 5×22 + 5 = 1785 ккал<br>
+                TDEE = 1785 × 1.55 ≈ <strong>2767 ккал</strong>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Фитнес & ЗОЖ. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

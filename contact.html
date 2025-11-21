@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Фитнес & ЗОЖ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О тренере</a>
+        <a href="programs.html">Программы</a>
+        <a href="nutrition.html">Питание</a>
+        <a href="metrics.html">Биометрика</a>
+        <a href="progress.html">Прогресс</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="active">Контакты</a>
+    </nav>
+
+    <main class="container">
+        <h1>Свяжитесь со мной</h1>
+        <p>Оставьте заявку — я отвечу в течение 24 часов.</p>
+
+        <form id="contactForm" class="contact-form">
+            <label>
+                Имя *
+                <input type="text" id="name" required>
+            </label>
+
+            <label>
+                Ваша цель *
+                <select id="goal" required>
+                    <option value="">— Выберите —</option>
+                    <option value="weight-loss">Похудение</option>
+                    <option value="muscle-gain">Набор мышечной массы</option>
+                    <option value="toning">Рельеф/подтягивание</option>
+                    <option value="health">Общее здоровье и тонус</option>
+                </select>
+            </label>
+
+            <fieldset>
+                <legend>Ваш опыт *</legend>
+                <label><input type="radio" name="exp" value="beginner" required> Новичок (менее 6 мес.)</label>
+                <label><input type="radio" name="exp" value="intermediate"> Опытный (6–24 мес.)</label>
+                <label><input type="radio" name="exp" value="advanced"> Профессионал (2+ года)</label>
+            </fieldset>
+
+            <label>
+                Сообщение
+                <textarea id="message" placeholder="Расскажите о себе, ограничениях, пожеланиях"></textarea>
+            </label>
+
+            <button type="submit" class="btn">Отправить заявку</button>
+            <p id="formMessage" class="form-message"></p>
+        </form>
+
+        <div class="contact-info">
+            <h3>Или напишите напрямую:</h3>
+            <p>📧 <a href="mailto:coach@example.com">coach@example.com</a></p>
+            <p>📱 Telegram: <a href="https://t.me/example">@fitness_coach</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Фитнес & ЗОЖ. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
